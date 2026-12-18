@@ -9,7 +9,7 @@ Type the role you want in plain words, like "remote sales manager" or "product d
 - **Plain-language search.** One box reads the role, level, place and minimum pay, then shows the closest and newest matches first. It covers every function (engineering, product, design, sales, customer success, marketing, IT, people, finance, operations) across US remote, California and New York, with extra depth in security, GRC and compliance.
 - **Who to contact.** Each role points to the likely hiring manager and a recruiter, or a LinkedIn search when nobody is known.
 - **Breakdowns by email.** The 10 best new roles for your search, daily, weekly or monthly. Each has a short brief, the pay when it's listed, and why it fits. Every email has one-click unsubscribe.
-- **In this together.** "Pass it on" sends a role that isn't right for you to people searching for that kind of work. "I landed a role" adds to a quiet monthly count. "Wear a smile" offers a LinkedIn banner and a photo ring, made right in your browser.
+- **Pass it on and I landed.** "Pass it on" sends a role that isn't right for you to people searching for that kind of work. "I landed a role" adds to a quiet monthly count. "Wear a smile" offers a LinkedIn banner and a photo ring, made right in your browser.
 - **A little fun.** Dotty the smiley winks, blinks and sticks out a tongue, and a fortune cookie holds a million fortunes.
 
 ## How it's built

@@ -222,6 +222,14 @@ import { compile, search, describe, fits, rank, isFresh, yearsToLevels, reachOut
     return f && !/\$\s?\d|\d\s?k\b/i.test(current) ? `${current}, $${Math.round(f / 1000)}k+` : current;
   }
 
+  function showTogether(pop) {
+    const t = $("together");
+    if (!t || !t.hidden) return;
+    t.hidden = false;
+    if (pop && !matchMedia("(prefers-reduced-motion: reduce)").matches) t.classList.add("pop");
+  }
+  try { if (localStorage.getItem("atnav-joined")) showTogether(false); } catch {}
+
   async function signup(e) {
     e.preventDefault();
     const msg = $("msg");
@@ -242,6 +250,9 @@ import { compile, search, describe, fits, rank, isFresh, yearsToLevels, reachOut
       msg.textContent = "Check your inbox. Tap the link in our email to confirm, or to add this search if you're already signed up.";
       $("name").value = ""; $("email").value = "";
       $("form").querySelectorAll(".fields, .often").forEach((el) => (el.hidden = true));
+      // Pass it on / I landed / Wear a smile only shows once someone has signed up (Donta: the page was too busy).
+      try { localStorage.setItem("atnav-joined", "1"); } catch {}
+      showTogether(true);
     } catch (err) {
       msg.textContent = err.message && err.message !== "offline" && !/fetch|network|JSON/i.test(err.message) ? err.message
         : location.hostname.endsWith("atnav.org") ? "Something went wrong. Please try again in a minute." : "Sign-up opens when the site goes live. This is a preview.";

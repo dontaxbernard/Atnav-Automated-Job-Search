@@ -168,10 +168,10 @@ Below the search, "Read your fortune" cracks a cookie and shows a fortune on a p
   `npx wrangler d1 execute atnav --remote --file=migrations/0001-role-summary.sql`
   `npx wrangler d1 execute atnav --remote --file=migrations/0002-role-found-at.sql`
 
-## In this together: Pass it on, I landed, Wear a smile
+## Pass it on, I landed, Wear a smile
 
 - **Pass it on:** each role on the page has "Not for me? Pass it on". One tap (no typing, no names) sends it to subscribers whose search it fits: it shows at the top of their next regular Breakdown under "Passed on to you". No extra emails. One visitor counts once a role, up to 30 an hour (`passes` table, salted IP hash only). The page shows "Passed on by N people" on a role.
-- **I landed:** the "In this together" section has an "I landed a role" button: an optional first name, counted once a month per visitor. The page shows "N people landed a role this month" only from 5 on, and never a made-up number. First names show only after approval on the admin page ("Names for the landed count"). The email's "I got a job" link also adds to the month's count, without a name.
+- **I landed:** the section under the results has an "I landed a role" button: an optional first name, counted once a month per visitor. The page shows "N people landed a role this month" only from 5 on, and never a made-up number. First names show only after approval on the admin page ("Names for the landed count"). The email's "I got a job" link also adds to the month's count, without a name.
 - **Wear a smile:** `/smile/` has a LinkedIn banner, a plain smiley profile picture and a tool that puts the green ring and smiley on your own photo, in the browser only. Pictures live in `public/brand/`; `brand/share-card.png` is the link preview (og:image).
 - **Pass the smile:** the share button opens the phone's share sheet, or on a computer a menu: copy a message, email a friend, copy the link. There is no button to post to a feed.
 - Before deploying this version, add the two tables once:
