@@ -1,0 +1,41 @@
+# Cloudflare Worker for the Atnav job site. Setup steps: site/README.md.
+name = "atnav"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+# The site lives at atnav.org (bought in Cloudflare Registrar, Dec 18 2026). Top-level keys must come
+# before the first [table], or TOML puts them inside it.
+routes = [{ pattern = "atnav.org", custom_domain = true }]
+# A route turns the workers.dev address off unless this is set.
+workers_dev = true
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+# Unknown paths get public/404.html.
+not_found_handling = "404-page"
+# Every route src/worker.js answers must be listed, or 404.html is served instead. The admin board
+# is here so the worker can ask for ADMIN_PASSWORD.
+run_worker_first = ["/admin*", "/api/*", "/confirm", "/unsubscribe", "/often", "/fb", "/hired", "/manage", "/refer"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "atnav"
+database_id = "REPLACE_WITH_ID_FROM_wrangler_d1_create"
+
+# Email goes out through Cloudflare Email Service. Onboard atnav.org first (dashboard: Compute >
+# Email Service > Email Sending > Onboard Domain). Sending to subscribers needs Workers Paid.
+[[send_email]]
+name = "EMAIL"
+remote = true
+
+[vars]
+SITE_URL = "https://atnav.org"
+FROM_EMAIL = "Atnav <jobs@atnav.org>"
+REPLY_TO = ""
+
+# Every 5 minutes: read the next 10 job boards, round and round, so each board is read about once
+# an hour and the moving board on the page stays current. The first full round after 5 AM Pacific
+# (13:00 UTC) on Mondays sends the Breakdowns.
+[triggers]
+crons = ["*/5 * * * *"]

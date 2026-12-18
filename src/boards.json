@@ -1,0 +1,1808 @@
+[
+ {
+  "name": "Airbyte",
+  "ats": "ashby",
+  "slug": "airbyte",
+  "domain": "airbyte.com"
+ },
+ {
+  "name": "Apollo.io",
+  "ats": "ashby",
+  "slug": "apollo",
+  "domain": "apollo.io"
+ },
+ {
+  "name": "Artisan",
+  "ats": "ashby",
+  "slug": "artisan"
+ },
+ {
+  "name": "Astronomer",
+  "ats": "ashby",
+  "slug": "astronomer",
+  "domain": "astronomer.io"
+ },
+ {
+  "name": "Attention",
+  "ats": "ashby",
+  "slug": "attention",
+  "domain": "attention.tech"
+ },
+ {
+  "name": "Attio",
+  "ats": "ashby",
+  "slug": "attio",
+  "domain": "attio.com"
+ },
+ {
+  "name": "Baseten",
+  "ats": "ashby",
+  "slug": "baseten",
+  "domain": "baseten.co"
+ },
+ {
+  "name": "Bland",
+  "ats": "ashby",
+  "slug": "bland",
+  "domain": "bland.ai"
+ },
+ {
+  "name": "Campfire",
+  "ats": "ashby",
+  "slug": "campfire",
+  "domain": "campfire.ai"
+ },
+ {
+  "name": "Cartesia",
+  "ats": "ashby",
+  "slug": "cartesia",
+  "domain": "cartesia.ai"
+ },
+ {
+  "name": "Chili Piper",
+  "ats": "ashby",
+  "slug": "chilipiper",
+  "domain": "chilipiper.com"
+ },
+ {
+  "name": "Clay",
+  "ats": "ashby",
+  "slug": "claylabs",
+  "domain": "clay.com"
+ },
+ {
+  "name": "Clerk",
+  "ats": "ashby",
+  "slug": "clerk",
+  "edge": "authentication and identity",
+  "domain": "clerk.com"
+ },
+ {
+  "name": "ClickHouse",
+  "ats": "ashby",
+  "slug": "clickhouse",
+  "domain": "clickhouse.com"
+ },
+ {
+  "name": "ClickUp",
+  "ats": "ashby",
+  "slug": "clickup",
+  "domain": "clickup.com"
+ },
+ {
+  "name": "Codat",
+  "ats": "ashby",
+  "slug": "codat",
+  "domain": "codat.io"
+ },
+ {
+  "name": "CodeRabbit",
+  "ats": "ashby",
+  "slug": "coderabbit",
+  "domain": "coderabbit.ai"
+ },
+ {
+  "name": "Cohere",
+  "ats": "ashby",
+  "slug": "cohere",
+  "domain": "cohere.com"
+ },
+ {
+  "name": "Column",
+  "ats": "ashby",
+  "slug": "column",
+  "domain": "column.com"
+ },
+ {
+  "name": "Decagon",
+  "ats": "ashby",
+  "slug": "decagon",
+  "domain": "decagon.ai"
+ },
+ {
+  "name": "Deepgram",
+  "ats": "ashby",
+  "slug": "deepgram",
+  "domain": "deepgram.com"
+ },
+ {
+  "name": "Drata",
+  "ats": "ashby",
+  "slug": "drata",
+  "edge": "compliance automation",
+  "domain": "drata.com"
+ },
+ {
+  "name": "E2B",
+  "ats": "ashby",
+  "slug": "e2b",
+  "domain": "e2b.dev"
+ },
+ {
+  "name": "ElevenLabs",
+  "ats": "ashby",
+  "slug": "elevenlabs",
+  "domain": "elevenlabs.io"
+ },
+ {
+  "name": "Fathom",
+  "ats": "ashby",
+  "slug": "fathom",
+  "domain": "fathom.video"
+ },
+ {
+  "name": "Gorgias",
+  "ats": "ashby",
+  "slug": "gorgias",
+  "domain": "gorgias.com"
+ },
+ {
+  "name": "Granola",
+  "ats": "ashby",
+  "slug": "granola",
+  "domain": "granola.ai"
+ },
+ {
+  "name": "Graphite",
+  "ats": "ashby",
+  "slug": "graphite"
+ },
+ {
+  "name": "Harvey",
+  "ats": "ashby",
+  "slug": "harvey",
+  "domain": "harvey.ai"
+ },
+ {
+  "name": "Hex",
+  "ats": "ashby",
+  "slug": "hex",
+  "domain": "hex.tech"
+ },
+ {
+  "name": "incident.io",
+  "ats": "ashby",
+  "slug": "incident",
+  "domain": "incident.io"
+ },
+ {
+  "name": "Jellyfish",
+  "ats": "ashby",
+  "slug": "jellyfish",
+  "domain": "jellyfish.co"
+ },
+ {
+  "name": "Knock",
+  "ats": "ashby",
+  "slug": "knock",
+  "domain": "knock.app"
+ },
+ {
+  "name": "Kustomer",
+  "ats": "ashby",
+  "slug": "kustomer"
+ },
+ {
+  "name": "Lightdash",
+  "ats": "ashby",
+  "slug": "lightdash"
+ },
+ {
+  "name": "Linear",
+  "ats": "ashby",
+  "slug": "linear",
+  "domain": "linear.app"
+ },
+ {
+  "name": "LiveKit",
+  "ats": "ashby",
+  "slug": "livekit",
+  "domain": "livekit.io"
+ },
+ {
+  "name": "Material Security",
+  "ats": "ashby",
+  "slug": "materialsecurity",
+  "edge": "email and cloud security",
+  "domain": "material.security"
+ },
+ {
+  "name": "Materialize",
+  "ats": "ashby",
+  "slug": "materialize"
+ },
+ {
+  "name": "Merge",
+  "ats": "ashby",
+  "slug": "merge",
+  "domain": "merge.dev"
+ },
+ {
+  "name": "Miro",
+  "ats": "ashby",
+  "slug": "miro"
+ },
+ {
+  "name": "Modal",
+  "ats": "ashby",
+  "slug": "modal",
+  "domain": "modal.com"
+ },
+ {
+  "name": "Modern Treasury",
+  "ats": "ashby",
+  "slug": "moderntreasury",
+  "domain": "moderntreasury.com"
+ },
+ {
+  "name": "MotherDuck",
+  "ats": "ashby",
+  "slug": "motherduck",
+  "domain": "motherduck.com"
+ },
+ {
+  "name": "n8n",
+  "ats": "ashby",
+  "slug": "n8n",
+  "domain": "n8n.io"
+ },
+ {
+  "name": "Neon",
+  "ats": "ashby",
+  "slug": "neon"
+ },
+ {
+  "name": "Notion",
+  "ats": "ashby",
+  "slug": "notion",
+  "domain": "notion.so"
+ },
+ {
+  "name": "Numeric",
+  "ats": "ashby",
+  "slug": "numeric",
+  "domain": "numeric.io"
+ },
+ {
+  "name": "Omni",
+  "ats": "ashby",
+  "slug": "omni",
+  "domain": "omni.co"
+ },
+ {
+  "name": "Oneleet",
+  "ats": "ashby",
+  "slug": "oneleet",
+  "edge": "security and compliance",
+  "domain": "oneleet.com"
+ },
+ {
+  "name": "OpsLevel",
+  "ats": "ashby",
+  "slug": "opslevel"
+ },
+ {
+  "name": "Paragon",
+  "ats": "ashby",
+  "slug": "paragon"
+ },
+ {
+  "name": "Perplexity",
+  "ats": "ashby",
+  "slug": "perplexity",
+  "domain": "perplexity.ai"
+ },
+ {
+  "name": "Persona",
+  "ats": "ashby",
+  "slug": "persona",
+  "edge": "identity verification",
+  "domain": "withpersona.com"
+ },
+ {
+  "name": "Pinecone",
+  "ats": "ashby",
+  "slug": "pinecone",
+  "domain": "pinecone.io"
+ },
+ {
+  "name": "Plaid",
+  "ats": "ashby",
+  "slug": "plaid",
+  "domain": "plaid.com"
+ },
+ {
+  "name": "Plain",
+  "ats": "ashby",
+  "slug": "plain"
+ },
+ {
+  "name": "Prefect",
+  "ats": "ashby",
+  "slug": "prefect",
+  "domain": "prefect.io"
+ },
+ {
+  "name": "Profound",
+  "ats": "ashby",
+  "slug": "profound",
+  "domain": "tryprofound.com"
+ },
+ {
+  "name": "Pylon",
+  "ats": "ashby",
+  "slug": "pylon",
+  "domain": "usepylon.com"
+ },
+ {
+  "name": "Quo",
+  "ats": "ashby",
+  "slug": "quo",
+  "domain": "quo.com"
+ },
+ {
+  "name": "Railway",
+  "ats": "ashby",
+  "slug": "railway",
+  "domain": "railway.com"
+ },
+ {
+  "name": "Ramp",
+  "ats": "ashby",
+  "slug": "ramp",
+  "domain": "ramp.com"
+ },
+ {
+  "name": "Raycast",
+  "ats": "ashby",
+  "slug": "raycast"
+ },
+ {
+  "name": "Render",
+  "ats": "ashby",
+  "slug": "render",
+  "domain": "render.com"
+ },
+ {
+  "name": "Replit",
+  "ats": "ashby",
+  "slug": "replit",
+  "domain": "replit.com"
+ },
+ {
+  "name": "Resend",
+  "ats": "ashby",
+  "slug": "resend",
+  "domain": "resend.com"
+ },
+ {
+  "name": "Rillet",
+  "ats": "ashby",
+  "slug": "rillet",
+  "domain": "rillet.com"
+ },
+ {
+  "name": "Rogo",
+  "ats": "ashby",
+  "slug": "rogo",
+  "domain": "rogo.ai"
+ },
+ {
+  "name": "Rutter",
+  "ats": "ashby",
+  "slug": "rutter"
+ },
+ {
+  "name": "Sanity",
+  "ats": "ashby",
+  "slug": "sanity",
+  "domain": "sanity.io"
+ },
+ {
+  "name": "Secureframe",
+  "ats": "ashby",
+  "slug": "secureframe",
+  "edge": "compliance automation",
+  "domain": "secureframe.com"
+ },
+ {
+  "name": "Semgrep",
+  "ats": "ashby",
+  "slug": "semgrep",
+  "edge": "application security",
+  "domain": "semgrep.dev"
+ },
+ {
+  "name": "Sentry",
+  "ats": "ashby",
+  "slug": "sentry"
+ },
+ {
+  "name": "Sierra",
+  "ats": "ashby",
+  "slug": "sierra",
+  "domain": "sierra.ai"
+ },
+ {
+  "name": "Snyk",
+  "ats": "ashby",
+  "slug": "snyk",
+  "edge": "application security",
+  "domain": "snyk.io"
+ },
+ {
+  "name": "Speechmatics",
+  "ats": "ashby",
+  "slug": "speechmatics",
+  "domain": "speechmatics.com"
+ },
+ {
+  "name": "Stytch",
+  "ats": "ashby",
+  "slug": "stytch",
+  "edge": "authentication and identity"
+ },
+ {
+  "name": "Supabase",
+  "ats": "ashby",
+  "slug": "supabase",
+  "domain": "supabase.com"
+ },
+ {
+  "name": "Swarmia",
+  "ats": "ashby",
+  "slug": "swarmia"
+ },
+ {
+  "name": "Tabs",
+  "ats": "ashby",
+  "slug": "tabs"
+ },
+ {
+  "name": "Temporal Technologies",
+  "ats": "ashby",
+  "slug": "temporal",
+  "domain": "temporal.io"
+ },
+ {
+  "name": "Unify",
+  "ats": "ashby",
+  "slug": "unify"
+ },
+ {
+  "name": "Unit",
+  "ats": "ashby",
+  "slug": "unit"
+ },
+ {
+  "name": "Vantage",
+  "ats": "ashby",
+  "slug": "vantage",
+  "domain": "vantage.sh"
+ },
+ {
+  "name": "Vapi",
+  "ats": "ashby",
+  "slug": "vapi"
+ },
+ {
+  "name": "Warp",
+  "ats": "ashby",
+  "slug": "warp",
+  "domain": "joinwarp.com"
+ },
+ {
+  "name": "Weaviate",
+  "ats": "ashby",
+  "slug": "weaviate"
+ },
+ {
+  "name": "Webflow",
+  "ats": "ashby",
+  "slug": "webflow",
+  "domain": "webflow.com"
+ },
+ {
+  "name": "WorkOS",
+  "ats": "ashby",
+  "slug": "workos",
+  "edge": "enterprise identity and SSO"
+ },
+ {
+  "name": "WRITER",
+  "ats": "ashby",
+  "slug": "writer",
+  "domain": "writer.com"
+ },
+ {
+  "name": "Zapier",
+  "ats": "ashby",
+  "slug": "zapier"
+ },
+ {
+  "name": "Zed",
+  "ats": "ashby",
+  "slug": "zed"
+ },
+ {
+  "name": "Vercel",
+  "ats": "greenhouse",
+  "slug": "vercel"
+ },
+ {
+  "name": "Figma",
+  "ats": "greenhouse",
+  "slug": "figma"
+ },
+ {
+  "name": "Gusto",
+  "ats": "greenhouse",
+  "slug": "gusto"
+ },
+ {
+  "name": "Brex",
+  "ats": "greenhouse",
+  "slug": "brex"
+ },
+ {
+  "name": "Mercury",
+  "ats": "greenhouse",
+  "slug": "mercury"
+ },
+ {
+  "name": "Lattice",
+  "ats": "greenhouse",
+  "slug": "lattice"
+ },
+ {
+  "name": "Salesloft",
+  "ats": "greenhouse",
+  "slug": "salesloft"
+ },
+ {
+  "name": "Mixpanel",
+  "ats": "greenhouse",
+  "slug": "mixpanel"
+ },
+ {
+  "name": "Airtable",
+  "ats": "greenhouse",
+  "slug": "airtable"
+ },
+ {
+  "name": "Calendly",
+  "ats": "greenhouse",
+  "slug": "calendly"
+ },
+ {
+  "name": "LaunchDarkly",
+  "ats": "greenhouse",
+  "slug": "launchdarkly"
+ },
+ {
+  "name": "Cockroach Labs",
+  "ats": "greenhouse",
+  "slug": "cockroachlabs"
+ },
+ {
+  "name": "Databricks",
+  "ats": "greenhouse",
+  "slug": "databricks"
+ },
+ {
+  "name": "Fivetran",
+  "ats": "greenhouse",
+  "slug": "fivetran"
+ },
+ {
+  "name": "6sense",
+  "ats": "greenhouse",
+  "slug": "6sense"
+ },
+ {
+  "name": "Dialpad",
+  "ats": "greenhouse",
+  "slug": "dialpad"
+ },
+ {
+  "name": "Intercom",
+  "ats": "greenhouse",
+  "slug": "intercom"
+ },
+ {
+  "name": "Tines",
+  "ats": "greenhouse",
+  "slug": "tines",
+  "edge": "security automation"
+ },
+ {
+  "name": "Wiz",
+  "ats": "greenhouse",
+  "slug": "wizinc",
+  "edge": "cloud security"
+ },
+ {
+  "name": "Axonius",
+  "ats": "greenhouse",
+  "slug": "axonius",
+  "edge": "security asset management"
+ },
+ {
+  "name": "Chainguard",
+  "ats": "greenhouse",
+  "slug": "chainguard",
+  "edge": "software supply chain security"
+ },
+ {
+  "name": "Tailscale",
+  "ats": "greenhouse",
+  "slug": "tailscale",
+  "edge": "secure networking"
+ },
+ {
+  "name": "Netlify",
+  "ats": "greenhouse",
+  "slug": "netlify"
+ },
+ {
+  "name": "PlanetScale",
+  "ats": "greenhouse",
+  "slug": "planetscale"
+ },
+ {
+  "name": "Grafana Labs",
+  "ats": "greenhouse",
+  "slug": "grafanalabs"
+ },
+ {
+  "name": "Honeycomb",
+  "ats": "greenhouse",
+  "slug": "honeycomb"
+ },
+ {
+  "name": "Harness",
+  "ats": "greenhouse",
+  "slug": "harnessinc"
+ },
+ {
+  "name": "CircleCI",
+  "ats": "greenhouse",
+  "slug": "circleci"
+ },
+ {
+  "name": "Buildkite",
+  "ats": "greenhouse",
+  "slug": "buildkite"
+ },
+ {
+  "name": "Sigma Computing",
+  "ats": "greenhouse",
+  "slug": "sigmacomputing"
+ },
+ {
+  "name": "Contentful",
+  "ats": "greenhouse",
+  "slug": "contentful"
+ },
+ {
+  "name": "Algolia",
+  "ats": "greenhouse",
+  "slug": "algolia"
+ },
+ {
+  "name": "Anthropic",
+  "ats": "greenhouse",
+  "slug": "anthropic"
+ },
+ {
+  "name": "Checkr",
+  "ats": "greenhouse",
+  "slug": "checkr",
+  "edge": "background checks and compliance"
+ },
+ {
+  "name": "Remote",
+  "ats": "greenhouse",
+  "slug": "remote"
+ },
+ {
+  "name": "Carta",
+  "ats": "greenhouse",
+  "slug": "carta"
+ },
+ {
+  "name": "Stripe",
+  "ats": "greenhouse",
+  "slug": "stripe"
+ },
+ {
+  "name": "Descript",
+  "ats": "greenhouse",
+  "slug": "descript"
+ },
+ {
+  "name": "Pendo",
+  "ats": "greenhouse",
+  "slug": "pendo"
+ },
+ {
+  "name": "Attentive",
+  "ats": "greenhouse",
+  "slug": "attentive"
+ },
+ {
+  "name": "Abacus.AI",
+  "ats": "greenhouse",
+  "slug": "abacus"
+ },
+ {
+  "name": "Alloy",
+  "ats": "greenhouse",
+  "slug": "alloy",
+  "edge": "identity and fraud risk"
+ },
+ {
+  "name": "Labelbox",
+  "ats": "greenhouse",
+  "slug": "labelbox"
+ },
+ {
+  "name": "Greenhouse",
+  "ats": "greenhouse",
+  "slug": "greenhouse"
+ },
+ {
+  "name": "At-Bay",
+  "ats": "greenhouse",
+  "slug": "atbay",
+  "edge": "cyber insurance and security risk"
+ },
+ {
+  "name": "BigID",
+  "ats": "greenhouse",
+  "slug": "bigid",
+  "edge": "data privacy and security"
+ },
+ {
+  "name": "Huntress",
+  "ats": "greenhouse",
+  "slug": "huntress",
+  "edge": "managed security"
+ },
+ {
+  "name": "Osano",
+  "ats": "greenhouse",
+  "slug": "osano",
+  "edge": "privacy compliance"
+ },
+ {
+  "name": "Everlaw",
+  "ats": "greenhouse",
+  "slug": "everlaw"
+ },
+ {
+  "name": "Scale AI",
+  "ats": "greenhouse",
+  "slug": "scaleai"
+ },
+ {
+  "name": "Snorkel AI",
+  "ats": "greenhouse",
+  "slug": "snorkelai"
+ },
+ {
+  "name": "Justworks",
+  "ats": "greenhouse",
+  "slug": "justworks"
+ },
+ {
+  "name": "Culture Amp",
+  "ats": "greenhouse",
+  "slug": "cultureamp"
+ },
+ {
+  "name": "Coalition",
+  "ats": "greenhouse",
+  "slug": "coalition",
+  "edge": "cyber insurance and security risk"
+ },
+ {
+  "name": "Orca Security",
+  "ats": "greenhouse",
+  "slug": "orcasecurity",
+  "edge": "cloud security"
+ },
+ {
+  "name": "Expel",
+  "ats": "greenhouse",
+  "slug": "expel",
+  "edge": "managed security"
+ },
+ {
+  "name": "Ketch",
+  "ats": "greenhouse",
+  "slug": "ketch",
+  "edge": "privacy compliance"
+ },
+ {
+  "name": "OneTrust",
+  "ats": "greenhouse",
+  "slug": "onetrust",
+  "edge": "privacy, security and GRC"
+ },
+ {
+  "name": "Outreach",
+  "ats": "lever",
+  "slug": "outreach"
+ },
+ {
+  "name": "JumpCloud",
+  "ats": "lever",
+  "slug": "jumpcloud",
+  "edge": "identity and device management"
+ },
+ {
+  "name": "Sysdig",
+  "ats": "lever",
+  "slug": "sysdig",
+  "edge": "cloud security"
+ },
+ {
+  "name": "Coalfire",
+  "ats": "lever",
+  "slug": "coalfire",
+  "edge": "compliance audits (SOC 2, FedRAMP)"
+ },
+ {
+  "name": "1Password",
+  "ats": "ashby",
+  "slug": "1password",
+  "edge": "password and secrets management",
+  "domain": "1password.com"
+ },
+ {
+  "name": "Cribl",
+  "ats": "ashby",
+  "slug": "cribl",
+  "edge": "security data pipelines",
+  "domain": "cribl.io"
+ },
+ {
+  "name": "Cyberhaven",
+  "ats": "ashby",
+  "slug": "cyberhaven",
+  "edge": "data security",
+  "domain": "cyberhaven.com"
+ },
+ {
+  "name": "Doppel",
+  "ats": "ashby",
+  "slug": "doppel",
+  "edge": "phishing and brand protection",
+  "domain": "doppel.com"
+ },
+ {
+  "name": "Doppler",
+  "ats": "ashby",
+  "slug": "doppler",
+  "edge": "secrets management",
+  "domain": "doppler.com"
+ },
+ {
+  "name": "Ethyca",
+  "ats": "ashby",
+  "slug": "ethyca",
+  "edge": "privacy compliance",
+  "domain": "ethyca.com"
+ },
+ {
+  "name": "Horizon3.ai",
+  "ats": "ashby",
+  "slug": "horizon3ai",
+  "edge": "autonomous pentesting",
+  "domain": "horizon3.ai"
+ },
+ {
+  "name": "Infisical",
+  "ats": "ashby",
+  "slug": "infisical",
+  "edge": "secrets management",
+  "domain": "infisical.com"
+ },
+ {
+  "name": "Lumos",
+  "ats": "ashby",
+  "slug": "lumos",
+  "edge": "identity governance",
+  "domain": "lumos.com"
+ },
+ {
+  "name": "Nudge Security",
+  "ats": "ashby",
+  "slug": "nudgesecurity",
+  "edge": "SaaS security",
+  "domain": "nudgesecurity.com"
+ },
+ {
+  "name": "Opal Security",
+  "ats": "ashby",
+  "slug": "opal",
+  "edge": "access management",
+  "domain": "opal.dev"
+ },
+ {
+  "name": "RegScale",
+  "ats": "ashby",
+  "slug": "regscale",
+  "edge": "compliance automation",
+  "domain": "regscale.com"
+ },
+ {
+  "name": "Sardine",
+  "ats": "ashby",
+  "slug": "sardine",
+  "edge": "fraud and compliance",
+  "domain": "sardine.ai"
+ },
+ {
+  "name": "Socket",
+  "ats": "ashby",
+  "slug": "socket",
+  "edge": "software supply chain security",
+  "domain": "socket.dev"
+ },
+ {
+  "name": "TENEX.AI",
+  "ats": "ashby",
+  "slug": "tenex",
+  "edge": "AI security operations",
+  "domain": "tenex.ai"
+ },
+ {
+  "name": "UpGuard",
+  "ats": "ashby",
+  "slug": "upguard",
+  "edge": "third-party risk",
+  "domain": "upguard.com"
+ },
+ {
+  "name": "WitnessAI",
+  "ats": "ashby",
+  "slug": "witnessai",
+  "edge": "AI security",
+  "domain": "witness.ai"
+ },
+ {
+  "name": "Zania",
+  "ats": "ashby",
+  "slug": "zania",
+  "edge": "GRC automation",
+  "domain": "zania.ai"
+ },
+ {
+  "name": "AuthZed",
+  "ats": "ashby",
+  "slug": "AuthZed",
+  "edge": "authorization",
+  "domain": "authzed.com"
+ },
+ {
+  "name": "Footprint",
+  "ats": "ashby",
+  "slug": "Footprint",
+  "edge": "identity verification",
+  "domain": "onefootprint.com"
+ },
+ {
+  "name": "HackerOne",
+  "ats": "ashby",
+  "slug": "HackerOne",
+  "edge": "security testing and bug bounty",
+  "domain": "hackerone.com"
+ },
+ {
+  "name": "Middesk",
+  "ats": "ashby",
+  "slug": "Middesk",
+  "edge": "business identity and KYB compliance",
+  "domain": "middesk.com"
+ },
+ {
+  "name": "Smallstep",
+  "ats": "ashby",
+  "slug": "Smallstep",
+  "edge": "device identity",
+  "domain": "smallstep.com"
+ },
+ {
+  "name": "Socure",
+  "ats": "ashby",
+  "slug": "Socure",
+  "edge": "identity verification and fraud",
+  "domain": "socure.com"
+ },
+ {
+  "name": "Apiiro",
+  "ats": "greenhouse",
+  "slug": "apiiro",
+  "edge": "application security",
+  "domain": "apiiro.com"
+ },
+ {
+  "name": "AppViewX",
+  "ats": "greenhouse",
+  "slug": "appviewx",
+  "edge": "machine identity",
+  "domain": "appviewx.com"
+ },
+ {
+  "name": "BeyondTrust",
+  "ats": "greenhouse",
+  "slug": "beyondtrust",
+  "edge": "privileged access",
+  "domain": "beyondtrust.com"
+ },
+ {
+  "name": "Bishop Fox",
+  "ats": "greenhouse",
+  "slug": "bishopfox",
+  "edge": "offensive security",
+  "domain": "bishopfox.com"
+ },
+ {
+  "name": "Bitwarden",
+  "ats": "greenhouse",
+  "slug": "bitwarden",
+  "edge": "password management",
+  "domain": "bitwarden.com"
+ },
+ {
+  "name": "Blumira",
+  "ats": "greenhouse",
+  "slug": "blumira",
+  "edge": "security monitoring",
+  "domain": "blumira.com"
+ },
+ {
+  "name": "Britive",
+  "ats": "greenhouse",
+  "slug": "britive",
+  "edge": "cloud privileged access",
+  "domain": "britive.com"
+ },
+ {
+  "name": "Bugcrowd",
+  "ats": "greenhouse",
+  "slug": "bugcrowd",
+  "edge": "crowdsourced security testing",
+  "domain": "bugcrowd.com"
+ },
+ {
+  "name": "Censys",
+  "ats": "greenhouse",
+  "slug": "censys",
+  "edge": "attack surface management",
+  "domain": "censys.com"
+ },
+ {
+  "name": "Dashlane",
+  "ats": "greenhouse",
+  "slug": "dashlane",
+  "edge": "password management",
+  "domain": "dashlane.com"
+ },
+ {
+  "name": "DataGrail",
+  "ats": "greenhouse",
+  "slug": "datagrail",
+  "edge": "privacy compliance",
+  "domain": "datagrail.io"
+ },
+ {
+  "name": "Descope",
+  "ats": "greenhouse",
+  "slug": "descope",
+  "edge": "authentication",
+  "domain": "descope.com"
+ },
+ {
+  "name": "Dragos",
+  "ats": "greenhouse",
+  "slug": "dragos",
+  "edge": "industrial cybersecurity",
+  "domain": "dragos.com"
+ },
+ {
+  "name": "Dropzone AI",
+  "ats": "greenhouse",
+  "slug": "dropzoneai",
+  "edge": "AI security operations",
+  "domain": "dropzone.ai"
+ },
+ {
+  "name": "Endor Labs",
+  "ats": "greenhouse",
+  "slug": "endorlabs",
+  "edge": "application security",
+  "domain": "endorlabs.com"
+ },
+ {
+  "name": "HiddenLayer",
+  "ats": "greenhouse",
+  "slug": "hiddenlayer",
+  "edge": "AI security",
+  "domain": "hiddenlayer.com"
+ },
+ {
+  "name": "Hyperproof",
+  "ats": "greenhouse",
+  "slug": "hyperproof",
+  "edge": "GRC and compliance",
+  "domain": "hyperproof.io"
+ },
+ {
+  "name": "Incode",
+  "ats": "greenhouse",
+  "slug": "incode",
+  "edge": "identity verification",
+  "domain": "incode.com"
+ },
+ {
+  "name": "Island",
+  "ats": "greenhouse",
+  "slug": "island",
+  "edge": "enterprise browser security",
+  "domain": "island.io"
+ },
+ {
+  "name": "Jumio",
+  "ats": "greenhouse",
+  "slug": "jumio",
+  "edge": "identity verification",
+  "domain": "jumio.com"
+ },
+ {
+  "name": "LastPass",
+  "ats": "greenhouse",
+  "slug": "lastpass",
+  "edge": "password management",
+  "domain": "lastpass.com"
+ },
+ {
+  "name": "Legit Security",
+  "ats": "greenhouse",
+  "slug": "legitsecurity",
+  "edge": "application security",
+  "domain": "legitsecurity.com"
+ },
+ {
+  "name": "Nozomi Networks",
+  "ats": "greenhouse",
+  "slug": "nozominetworks",
+  "edge": "OT security",
+  "domain": "nozominetworks.com"
+ },
+ {
+  "name": "Prove",
+  "ats": "greenhouse",
+  "slug": "prove",
+  "edge": "identity verification",
+  "domain": "prove.com"
+ },
+ {
+  "name": "Resilience",
+  "ats": "greenhouse",
+  "slug": "resilience",
+  "edge": "cyber insurance and security risk",
+  "domain": "cyberresilience.com"
+ },
+ {
+  "name": "SafeBreach",
+  "ats": "greenhouse",
+  "slug": "safebreach",
+  "edge": "breach and attack simulation",
+  "domain": "safebreach.com"
+ },
+ {
+  "name": "SecurityScorecard",
+  "ats": "greenhouse",
+  "slug": "securityscorecard",
+  "edge": "security ratings and third-party risk",
+  "domain": "securityscorecard.com"
+ },
+ {
+  "name": "SpyCloud",
+  "ats": "greenhouse",
+  "slug": "spycloud",
+  "edge": "identity threat protection",
+  "domain": "spycloud.com"
+ },
+ {
+  "name": "Sweet Security",
+  "ats": "greenhouse",
+  "slug": "sweetsecurity",
+  "edge": "cloud runtime security",
+  "domain": "sweet.security"
+ },
+ {
+  "name": "Synack",
+  "ats": "greenhouse",
+  "slug": "synack",
+  "edge": "security testing",
+  "domain": "synack.com"
+ },
+ {
+  "name": "Tanium",
+  "ats": "greenhouse",
+  "slug": "tanium",
+  "edge": "endpoint security",
+  "domain": "tanium.com"
+ },
+ {
+  "name": "Thoropass",
+  "ats": "greenhouse",
+  "slug": "thoropass",
+  "edge": "compliance audits",
+  "domain": "thoropass.com"
+ },
+ {
+  "name": "Token Security",
+  "ats": "greenhouse",
+  "slug": "tokensecurity",
+  "edge": "non-human identity security",
+  "domain": "token.security"
+ },
+ {
+  "name": "Torq",
+  "ats": "greenhouse",
+  "slug": "torq",
+  "edge": "security automation",
+  "domain": "torq.io"
+ },
+ {
+  "name": "Veracode",
+  "ats": "greenhouse",
+  "slug": "veracode",
+  "edge": "application security",
+  "domain": "veracode.com"
+ },
+ {
+  "name": "Veriff",
+  "ats": "greenhouse",
+  "slug": "veriff",
+  "edge": "identity verification",
+  "domain": "veriff.com"
+ },
+ {
+  "name": "Picus Security",
+  "ats": "lever",
+  "slug": "picus",
+  "edge": "breach and attack simulation",
+  "domain": "picussecurity.com"
+ },
+ {
+  "name": "Twingate",
+  "ats": "lever",
+  "slug": "twingate",
+  "edge": "zero trust networking",
+  "domain": "twingate.com"
+ },
+ {
+  "name": "Abridge",
+  "ats": "ashby",
+  "slug": "abridge",
+  "domain": "abridge.com"
+ },
+ {
+  "name": "Ambience Healthcare",
+  "ats": "ashby",
+  "slug": "ambiencehealthcare",
+  "domain": "ambiencehealthcare.com"
+ },
+ {
+  "name": "Commure",
+  "ats": "ashby",
+  "slug": "commure",
+  "domain": "commure.com"
+ },
+ {
+  "name": "Headway",
+  "ats": "ashby",
+  "slug": "headway",
+  "domain": "headway.co"
+ },
+ {
+  "name": "Zocdoc",
+  "ats": "greenhouse",
+  "slug": "zocdoc",
+  "domain": "zocdoc.com"
+ },
+ {
+  "name": "Komodo Health",
+  "ats": "greenhouse",
+  "slug": "komodohealth",
+  "domain": "komodohealth.com"
+ },
+ {
+  "name": "Color Health",
+  "ats": "ashby",
+  "slug": "color-health",
+  "domain": "color.com"
+ },
+ {
+  "name": "Elation Health",
+  "ats": "greenhouse",
+  "slug": "elationhealth",
+  "domain": "elationhealth.com"
+ },
+ {
+  "name": "Canvas Medical",
+  "ats": "ashby",
+  "slug": "canvas-medical",
+  "domain": "canvasmedical.com"
+ },
+ {
+  "name": "Notable",
+  "ats": "ashby",
+  "slug": "notable",
+  "domain": "notablehealth.com"
+ },
+ {
+  "name": "Suki",
+  "ats": "greenhouse",
+  "slug": "suki",
+  "domain": "suki.ai"
+ },
+ {
+  "name": "Garner Health",
+  "ats": "greenhouse",
+  "slug": "garnerhealth",
+  "domain": "getgarner.com"
+ },
+ {
+  "name": "Included Health",
+  "ats": "lever",
+  "slug": "includedhealth",
+  "domain": "includedhealth.com"
+ },
+ {
+  "name": "Sword Health",
+  "ats": "greenhouse",
+  "slug": "swordhealth",
+  "domain": "swordhealth.com"
+ },
+ {
+  "name": "Function Health",
+  "ats": "ashby",
+  "slug": "function-health",
+  "domain": "functionhealth.com"
+ },
+ {
+  "name": "Medely",
+  "ats": "ashby",
+  "slug": "medely",
+  "domain": "medely.com"
+ },
+ {
+  "name": "Tennr",
+  "ats": "ashby",
+  "slug": "tennr",
+  "domain": "tennr.com"
+ },
+ {
+  "name": "Arcadia",
+  "ats": "lever",
+  "slug": "arcadia",
+  "domain": "arcadia.io"
+ },
+ {
+  "name": "Navan",
+  "ats": "greenhouse",
+  "slug": "tripactions",
+  "domain": "navan.com"
+ },
+ {
+  "name": "Pilot",
+  "ats": "greenhouse",
+  "slug": "pilothq",
+  "domain": "pilot.com"
+ },
+ {
+  "name": "Lithic",
+  "ats": "greenhouse",
+  "slug": "lithic",
+  "domain": "lithic.com"
+ },
+ {
+  "name": "Highnote",
+  "ats": "greenhouse",
+  "slug": "highnote",
+  "domain": "highnote.com"
+ },
+ {
+  "name": "Pipe",
+  "ats": "greenhouse",
+  "slug": "pipetechnologies",
+  "domain": "pipe.com"
+ },
+ {
+  "name": "Found",
+  "ats": "greenhouse",
+  "slug": "found",
+  "domain": "found.com"
+ },
+ {
+  "name": "Mesh",
+  "ats": "ashby",
+  "slug": "mesh",
+  "domain": "meshconnect.com"
+ },
+ {
+  "name": "Ledge",
+  "ats": "ashby",
+  "slug": "ledge",
+  "domain": "ledge.co"
+ },
+ {
+  "name": "Figure Lending",
+  "ats": "greenhouse",
+  "slug": "figure",
+  "domain": "figure.com"
+ },
+ {
+  "name": "Rho",
+  "ats": "ashby",
+  "slug": "rho",
+  "domain": "rho.co"
+ },
+ {
+  "name": "Watershed",
+  "ats": "ashby",
+  "slug": "watershed",
+  "domain": "watershed.com"
+ },
+ {
+  "name": "Aurora Solar",
+  "ats": "ashby",
+  "slug": "aurorasolar",
+  "domain": "aurorasolar.com"
+ },
+ {
+  "name": "Crusoe",
+  "ats": "ashby",
+  "slug": "crusoe",
+  "domain": "crusoe.ai"
+ },
+ {
+  "name": "Span",
+  "ats": "ashby",
+  "slug": "span",
+  "domain": "span.io"
+ },
+ {
+  "name": "Sylvera",
+  "ats": "ashby",
+  "slug": "sylvera",
+  "domain": "sylvera.com"
+ },
+ {
+  "name": "Handshake",
+  "ats": "ashby",
+  "slug": "handshake",
+  "domain": "joinhandshake.com"
+ },
+ {
+  "name": "Outschool",
+  "ats": "ashby",
+  "slug": "outschool",
+  "domain": "outschool.com"
+ },
+ {
+  "name": "MagicSchool",
+  "ats": "ashby",
+  "slug": "magicschool",
+  "domain": "magicschool.ai"
+ },
+ {
+  "name": "Brightwheel",
+  "ats": "ashby",
+  "slug": "brightwheel",
+  "domain": "mybrightwheel.com"
+ },
+ {
+  "name": "ClassDojo",
+  "ats": "ashby",
+  "slug": "classdojo",
+  "domain": "classdojo.com"
+ },
+ {
+  "name": "Speak",
+  "ats": "ashby",
+  "slug": "speak",
+  "domain": "speak.com"
+ },
+ {
+  "name": "Faire",
+  "ats": "greenhouse",
+  "slug": "faire",
+  "domain": "faire.com"
+ },
+ {
+  "name": "ShipBob",
+  "ats": "greenhouse",
+  "slug": "shipbobinc",
+  "domain": "shipbob.com"
+ },
+ {
+  "name": "Loop Returns",
+  "ats": "lever",
+  "slug": "loopreturns",
+  "domain": "loopreturns.com"
+ },
+ {
+  "name": "Postscript",
+  "ats": "greenhouse",
+  "slug": "postscript",
+  "domain": "postscript.io"
+ },
+ {
+  "name": "Triple Whale",
+  "ats": "greenhouse",
+  "slug": "triplewhale",
+  "domain": "triplewhale.com"
+ },
+ {
+  "name": "Substack",
+  "ats": "ashby",
+  "slug": "substack",
+  "domain": "substack.com"
+ },
+ {
+  "name": "Patreon",
+  "ats": "ashby",
+  "slug": "patreon",
+  "domain": "patreon.com"
+ },
+ {
+  "name": "Kit",
+  "ats": "ashby",
+  "slug": "kit",
+  "domain": "kit.com"
+ },
+ {
+  "name": "Opus Clip",
+  "ats": "ashby",
+  "slug": "opusclip",
+  "domain": "opus.pro"
+ },
+ {
+  "name": "Synthesia",
+  "ats": "ashby",
+  "slug": "synthesia",
+  "domain": "synthesia.io"
+ },
+ {
+  "name": "HeyGen",
+  "ats": "greenhouse",
+  "slug": "heygen",
+  "domain": "heygen.com"
+ },
+ {
+  "name": "Tavus",
+  "ats": "ashby",
+  "slug": "tavus",
+  "domain": "tavus.io"
+ },
+ {
+  "name": "Patch",
+  "ats": "lever",
+  "slug": "patch",
+  "domain": "patch.com"
+ },
+ {
+  "name": "Skydio",
+  "ats": "ashby",
+  "slug": "skydio",
+  "domain": "skydio.com"
+ },
+ {
+  "name": "Figure AI",
+  "ats": "greenhouse",
+  "slug": "figureai",
+  "domain": "figure.ai"
+ },
+ {
+  "name": "Zipline",
+  "ats": "greenhouse",
+  "slug": "flyzipline",
+  "domain": "flyzipline.com"
+ },
+ {
+  "name": "Formic",
+  "ats": "greenhouse",
+  "slug": "formic",
+  "domain": "formic.co"
+ },
+ {
+  "name": "Mark43",
+  "ats": "greenhouse",
+  "slug": "mark43",
+  "domain": "mark43.com"
+ },
+ {
+  "name": "Ironclad",
+  "ats": "ashby",
+  "slug": "ironcladhq",
+  "domain": "ironcladapp.com"
+ },
+ {
+  "name": "Ashby",
+  "ats": "ashby",
+  "slug": "ashby",
+  "domain": "ashbyhq.com"
+ },
+ {
+  "name": "Oyster",
+  "ats": "ashby",
+  "slug": "oyster",
+  "domain": "oysterhr.com"
+ },
+ {
+  "name": "15Five",
+  "ats": "lever",
+  "slug": "15five",
+  "domain": "15five.com"
+ },
+ {
+  "name": "EliseAI",
+  "ats": "ashby",
+  "slug": "eliseai",
+  "domain": "eliseai.com"
+ },
+ {
+  "name": "Entrata",
+  "ats": "lever",
+  "slug": "entrata",
+  "domain": "entrata.com"
+ },
+ {
+  "name": "Openly",
+  "ats": "ashby",
+  "slug": "openly",
+  "domain": "openly.com"
+ },
+ {
+  "name": "Kin Insurance",
+  "ats": "ashby",
+  "slug": "kin",
+  "domain": "kin.com"
+ },
+ {
+  "name": "Ethos",
+  "ats": "greenhouse",
+  "slug": "ethoslife",
+  "domain": "ethos.com"
+ },
+ {
+  "name": "Federato",
+  "ats": "greenhouse",
+  "slug": "federato",
+  "domain": "federato.ai"
+ },
+ {
+  "name": "Flexport",
+  "ats": "greenhouse",
+  "slug": "flexport",
+  "domain": "flexport.com"
+ },
+ {
+  "name": "project44",
+  "ats": "greenhouse",
+  "slug": "project44",
+  "domain": "project44.com"
+ },
+ {
+  "name": "Loadsmart",
+  "ats": "lever",
+  "slug": "loadsmart",
+  "domain": "loadsmart.com"
+ },
+ {
+  "name": "Motive",
+  "ats": "greenhouse",
+  "slug": "gomotive",
+  "domain": "gomotive.com"
+ },
+ {
+  "name": "Hopper",
+  "ats": "ashby",
+  "slug": "hopper",
+  "domain": "hopper.com"
+ },
+ {
+  "name": "Canary Technologies",
+  "ats": "lever",
+  "slug": "canarytechnologies",
+  "domain": "canarytechnologies.com"
+ },
+ {
+  "name": "Glean",
+  "ats": "greenhouse",
+  "slug": "gleanwork",
+  "domain": "glean.com"
+ },
+ {
+  "name": "Gamma",
+  "ats": "ashby",
+  "slug": "gamma",
+  "domain": "gamma.app"
+ },
+ {
+  "name": "Lovable",
+  "ats": "ashby",
+  "slug": "lovable",
+  "domain": "lovable.dev"
+ },
+ {
+  "name": "StackBlitz",
+  "ats": "greenhouse",
+  "slug": "stackblitz",
+  "domain": "stackblitz.com"
+ },
+ {
+  "name": "Cognition",
+  "ats": "ashby",
+  "slug": "cognition",
+  "domain": "cognition.ai"
+ },
+ {
+  "name": "Suno",
+  "ats": "ashby",
+  "slug": "suno",
+  "domain": "suno.com"
+ },
+ {
+  "name": "Hume AI",
+  "ats": "greenhouse",
+  "slug": "humeai",
+  "domain": "hume.ai"
+ },
+ {
+  "name": "Together AI",
+  "ats": "greenhouse",
+  "slug": "togetherai",
+  "domain": "together.ai"
+ },
+ {
+  "name": "Fireworks AI",
+  "ats": "ashby",
+  "slug": "fireworks",
+  "domain": "fireworks.ai"
+ },
+ {
+  "name": "Front",
+  "ats": "ashby",
+  "slug": "frontcareers",
+  "domain": "front.com"
+ }
+]

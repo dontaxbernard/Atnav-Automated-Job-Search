@@ -1,0 +1,899 @@
+{
+ "functions": {
+  "sales_management": {
+   "label": "Sales Management",
+   "segments": {
+    "sdr_leadership": {
+     "label": "SDR/BDR managers",
+     "include": [
+      "\\b(sdr|bdr|sales development|adr|mdr) (team )?(manager|lead|leader|director)",
+      "(manager|director|head|vp),? (of )?sales development",
+      "\\b(sdr|bdr) manager"
+     ]
+    },
+    "ae_leadership": {
+     "label": "AE and sales managers",
+     "include": [
+      "\\b(sales|account executive|ae|commercial|mid[- ]market|enterprise|smb|startup) (team )?(manager|leader|lead)\\b",
+      "\\bsales leader",
+      "(first[- ]line|frontline|regional|area) (sales )?(manager|director)",
+      "manager,? (of )?(sales|account executives)"
+     ]
+    },
+    "enablement_leadership": {
+     "label": "Enablement and RevOps leaders",
+     "include": [
+      "(manager|director|head|vp),? (of )?(sales enablement|revenue enablement|revenue operations|sales operations)",
+      "(sales enablement|revenue operations|revops) (manager|director|lead)"
+     ]
+    },
+    "sales_executives": {
+     "label": "Directors and heads of sales",
+     "include": [
+      "(director|head|vp|vice president|svp),? (of )?(sales|revenue|global sales|commercial|enterprise sales|mid[- ]market)",
+      "\\b(cro|chief revenue officer|chief sales officer)\\b",
+      "sales director"
+     ]
+    }
+   },
+   "exclude": [
+    "\\b(engineer|engineering)\\b",
+    "accounting|accountant|recruit|talent"
+   ]
+  },
+  "customer_success": {
+   "label": "Customer Success",
+   "segments": {
+    "solutions_post_sale": {
+     "label": "Technical account managers",
+     "include": [
+      "technical account manager",
+      "\\btam\\b",
+      "customer engineer",
+      "solutions consultant,? post"
+     ]
+    },
+    "csm": {
+     "label": "Customer success managers",
+     "include": [
+      "customer success",
+      "\\bcsm\\b",
+      "client success",
+      "customer outcomes"
+     ]
+    },
+    "account_management": {
+     "label": "Account management and expansion",
+     "include": [
+      "account manager",
+      "account management",
+      "expansion",
+      "renewals?",
+      "upsell",
+      "growth account"
+     ]
+    },
+    "implementation": {
+     "label": "Implementation and onboarding",
+     "include": [
+      "implementation",
+      "\\b(technical|implementation|customer) consultant",
+      "onboarding (manager|specialist|consultant|lead)",
+      "professional services",
+      "deployment (manager|strategist|lead)",
+      "customer onboarding"
+     ]
+    },
+    "support": {
+     "label": "Customer support",
+     "include": [
+      "customer support",
+      "technical support",
+      "support (engineer|specialist|lead|manager|agent)",
+      "customer experience",
+      "customer care"
+     ]
+    }
+   },
+   "exclude": [
+    "\\b(it|helpdesk|help desk|service desk)\\b",
+    "\\b(software|fullstack|full[- ]stack|backend|frontend|platform) engineer|data scientist"
+   ]
+  },
+  "design": {
+   "label": "Design (UI/UX)",
+   "segments": {
+    "product_design": {
+     "label": "Product designers",
+     "include": [
+      "product design(er)?",
+      "ux/ui|ui/ux|ux designer|ui designer|interaction designer",
+      "design (lead|manager|director)",
+      "head of design"
+     ]
+    },
+    "research": {
+     "label": "User research",
+     "include": [
+      "ux research",
+      "user research",
+      "design research"
+     ]
+    },
+    "brand_visual": {
+     "label": "Brand and visual design",
+     "include": [
+      "brand designer",
+      "visual designer",
+      "graphic designer",
+      "marketing designer",
+      "motion designer",
+      "web designer"
+     ]
+    },
+    "design_systems": {
+     "label": "Design systems and design engineering",
+     "include": [
+      "design systems?",
+      "design engineer",
+      "ux engineer"
+     ]
+    }
+   },
+   "exclude": []
+  },
+  "marketing": {
+   "label": "Marketing",
+   "segments": {
+    "product_marketing": {
+     "label": "Product marketing",
+     "include": [
+      "product marketing",
+      "\\bpmm\\b",
+      "competitive intelligence"
+     ]
+    },
+    "demand_gen": {
+     "label": "Demand gen and growth",
+     "include": [
+      "demand gen",
+      "growth marketing",
+      "performance marketing",
+      "paid (media|acquisition|social|search)",
+      "lifecycle",
+      "marketing operations",
+      "marketing ops",
+      "abm|account[- ]based marketing",
+      "\\b(seo|sem)\\b"
+     ]
+    },
+    "content_brand": {
+     "label": "Content, brand and comms",
+     "include": [
+      "content",
+      "story",
+      "narrative",
+      "\\bwriter\\b",
+      "\\bvideo\\b",
+      "creative (director|lead|producer)",
+      "podcast",
+      "brand (manager|marketing|lead)",
+      "communications",
+      "\\bpr\\b|public relations",
+      "social media",
+      "copywriter",
+      "editorial"
+     ]
+    },
+    "field_partner": {
+     "label": "Field, events and partner marketing",
+     "include": [
+      "field marketing",
+      "events?",
+      "partner marketing",
+      "community"
+     ]
+    },
+    "marketing_general": {
+     "label": "Marketing leadership and generalists",
+     "include": [
+      "marketing"
+     ]
+    }
+   },
+   "exclude": [
+    "\\b(software|fullstack|full[- ]stack|backend|frontend|platform) engineer|data scientist"
+   ]
+  },
+  "product": {
+   "label": "Product Management",
+   "segments": {
+    "product_manager": {
+     "label": "Product managers",
+     "include": [
+      "product manager",
+      "product management",
+      "product owner",
+      "product lead",
+      "(director|head|vp|vice president|chief),? (of )?product\\b",
+      "\\bcpo\\b"
+     ]
+    },
+    "technical_program": {
+     "label": "Technical program managers",
+     "include": [
+      "technical program manager",
+      "\\btpm\\b",
+      "program manager",
+      "project manager"
+     ]
+    },
+    "product_ops_analytics": {
+     "label": "Product ops and analytics",
+     "include": [
+      "product operations",
+      "product ops",
+      "product analyst",
+      "product analytics"
+     ]
+    }
+   },
+   "exclude": [
+    "product (marketing|designer|design)",
+    "\\bproduct support\\b",
+    "\\b(grc|audit|compliance|security|fraud|risk)\\b"
+   ]
+  },
+  "sales": {
+   "label": "Sales",
+   "segments": {
+    "sdr_bdr": {
+     "label": "SDR/BDR (entry level)",
+     "include": [
+      "sales development",
+      "business development rep",
+      "\\b(sdr|bdr|adr|mdr)\\b",
+      "(account|market|lead) development rep",
+      "inbound (sales|rep)",
+      "outbound (sales|rep)"
+     ]
+    },
+    "account_executive": {
+     "label": "Account executives",
+     "include": [
+      "account executive",
+      "\\bae\\b",
+      "sales executive",
+      "sales representative",
+      "closer",
+      "enterprise sales",
+      "mid[- ]market sales",
+      "commercial sales",
+      "founding (sales|seller)",
+      "inside sales"
+     ]
+    },
+    "sales_engineering": {
+     "label": "Sales and solutions engineers",
+     "include": [
+      "sales engineer",
+      "solutions? (engineer|consultant|architect)",
+      "pre[- ]?sales",
+      "forward deployed",
+      "value engineer"
+     ]
+    },
+    "partnerships": {
+     "label": "Partnerships and channel",
+     "include": [
+      "partner(ship)?s? (manager|lead|director|development)",
+      "channel (sales|account|partner|manager)",
+      "alliances",
+      "business development (manager|lead|director)",
+      "manager,? business development",
+      "strategic partnerships"
+     ]
+    },
+    "revops_gtme": {
+     "label": "RevOps, sales ops and GTM engineering",
+     "include": [
+      "go[- ]to[- ]market engineer",
+      "\\bgtm engineer",
+      "\\bgtme\\b",
+      "revenue operations",
+      "\\brevops\\b",
+      "sales operations",
+      "sales ops",
+      "gtm (operations|systems|strategy)",
+      "deal desk",
+      "sales enablement",
+      "revenue enablement",
+      "sales strategy"
+     ]
+    }
+   },
+   "exclude": [
+    "\\b(japanese|german|french|spanish|dach|emea|apac|latam|anz|nordics|benelux)\\b"
+   ]
+  },
+  "engineering": {
+   "label": "Engineering",
+   "segments": {
+    "eng_management": {
+     "label": "Engineering managers and leaders",
+     "include": [
+      "engineering manager",
+      "(director|head|vp|vice president),? (of )?engineering",
+      "\\bcto\\b",
+      "tech lead manager"
+     ]
+    },
+    "security_eng": {
+     "label": "Security engineering",
+     "include": [
+      "security engineer",
+      "application security",
+      "appsec",
+      "product security",
+      "offensive security",
+      "detection",
+      "cloud security",
+      "engineer.*\\bsecurity\\b|\\bsecurity\\b.*engineer"
+     ]
+    },
+    "ai_ml": {
+     "label": "AI and ML",
+     "include": [
+      "machine learning",
+      "\\bml\\b",
+      "\\bai\\b",
+      "applied (ai|scientist)",
+      "research (engineer|scientist)",
+      "\\bresearcher\\b",
+      "\\bllm\\b",
+      "agent"
+     ]
+    },
+    "data": {
+     "label": "Data engineering and analytics",
+     "include": [
+      "data engineer",
+      "analytics engineer",
+      "data scientist",
+      "data platform",
+      "data infrastructure",
+      "data analyst",
+      "business intelligence",
+      "\\bbi (analyst|engineer|developer)",
+      "analytics (manager|lead|analyst)",
+      "data (analytics|science)"
+     ]
+    },
+    "platform_infra": {
+     "label": "Platform, infra, SRE and DevOps",
+     "include": [
+      "platform",
+      "infrastructure",
+      "\\binfra\\b",
+      "site reliability",
+      "\\bsre\\b",
+      "devops",
+      "cloud engineer",
+      "reliability",
+      "production engineer"
+     ]
+    },
+    "frontend": {
+     "label": "Frontend",
+     "include": [
+      "front[- ]?end",
+      "\\bui engineer",
+      "web engineer"
+     ]
+    },
+    "backend": {
+     "label": "Backend",
+     "include": [
+      "back[- ]?end",
+      "api engineer",
+      "distributed systems"
+     ]
+    },
+    "fullstack": {
+     "label": "Full-stack and product engineering",
+     "include": [
+      "full[- ]?stack",
+      "product engineer",
+      "growth engineer",
+      "founding engineer"
+     ]
+    },
+    "mobile": {
+     "label": "Mobile",
+     "include": [
+      "mobile",
+      "\\bios\\b",
+      "android",
+      "react native"
+     ]
+    },
+    "qa": {
+     "label": "QA and test",
+     "include": [
+      "\\bqa\\b",
+      "quality (assurance|engineer)",
+      "test (engineer|automation)",
+      "\\bsdet\\b"
+     ]
+    },
+    "software_general": {
+     "label": "Software engineers (general)",
+     "include": [
+      "software engineer",
+      "\\bswe\\b",
+      "software developer",
+      "\\bdeveloper\\b",
+      "member of technical staff",
+      "engineer"
+     ]
+    }
+   },
+   "exclude": [
+    "\\b(sales|support|gtm|go[- ]to[- ]market|revenue|it|helpdesk|design)\\b",
+    "recruit|talent|sourcer|accountant|accounting|payroll|assistant"
+   ]
+  },
+  "it": {
+   "label": "Information Technology",
+   "segments": {
+    "helpdesk": {
+     "label": "IT support and help desk",
+     "include": [
+      "it support",
+      "help ?desk",
+      "service desk",
+      "desktop support",
+      "it (specialist|technician|associate)"
+     ]
+    },
+    "it_systems": {
+     "label": "IT and corporate systems engineers",
+     "include": [
+      "it (engineer|systems|operations|ops|administrator|admin)",
+      "systems? administrator",
+      "sysadmin",
+      "corporate (engineering|systems|it)",
+      "business (systems|applications)",
+      "enterprise (applications|systems)",
+      "workplace (technology|engineer)",
+      "endpoint"
+     ]
+    },
+    "identity_access": {
+     "label": "Identity and access",
+     "include": [
+      "identity",
+      "\\biam\\b",
+      "okta",
+      "access management"
+     ]
+    },
+    "grc": {
+     "label": "Security, GRC and compliance",
+     "include": [
+      "\\bgrc\\b",
+      "governance,? risk",
+      "compliance (analyst|manager|specialist|lead|engineer)",
+      "security (analyst|operations|compliance)",
+      "risk (analyst|manager)",
+      "trust (and|&) (security|safety)|security assurance",
+      "audit"
+     ]
+    },
+    "it_leadership": {
+     "label": "IT managers and leaders",
+     "include": [
+      "it manager",
+      "(director|head|vp),? (of )?(it|information technology)",
+      "\\bcio\\b",
+      "information technology"
+     ]
+    }
+   },
+   "exclude": []
+  },
+  "people": {
+   "label": "People and HR",
+   "segments": {
+    "recruiting": {
+     "label": "Recruiting and talent acquisition",
+     "include": [
+      "recruit(er|ing|ment)",
+      "talent (acquisition|partner|sourcer|sourcing|lead|manager)",
+      "\\bsourcer\\b",
+      "\\bta (partner|lead|manager)\\b",
+      "candidate experience"
+     ]
+    },
+    "people_ops": {
+     "label": "People ops, HRIS, benefits and pay",
+     "include": [
+      "people (ops|operations|programs|systems|analytics|experience)",
+      "\\bhris\\b",
+      "benefits (manager|specialist|analyst|lead|administrator|partner)",
+      "total rewards",
+      "compensation (analyst|manager|partner|lead)",
+      "payroll",
+      "hr (operations|ops|coordinator|specialist|generalist|analyst)",
+      "employee experience",
+      "workday (analyst|administrator|consultant|lead)"
+     ]
+    },
+    "learning": {
+     "label": "Learning, development and culture",
+     "include": [
+      "learning (and|&) development",
+      "\\bl&d\\b",
+      "learning (program|experience|partner)",
+      "organizational development",
+      "culture",
+      "dei\\b|diversity"
+     ]
+    },
+    "people_partners": {
+     "label": "People partners and HR leaders",
+     "include": [
+      "people (partner|business partner|lead|manager)",
+      "\\bhrbp\\b",
+      "hr business partner",
+      "human resources",
+      "(director|head|vp|vice president),? (of )?(people|hr|talent)",
+      "chief people officer",
+      "\\bhr (manager|director|lead)\\b",
+      "people (team|generalist|coordinator|specialist)",
+      "\\bhr\\b"
+     ]
+    }
+   },
+   "exclude": [
+    "\\b(software|backend|frontend|full[- ]?stack|platform|data) engineer"
+   ]
+  },
+  "finance": {
+   "label": "Finance and Accounting",
+   "segments": {
+    "accounting": {
+     "label": "Accounting and controllership",
+     "include": [
+      "accountant",
+      "accounting",
+      "controller",
+      "accounts (payable|receivable)",
+      "\\b(ap|ar) (specialist|analyst|lead)\\b",
+      "revenue (recognition|accounting)",
+      "close manager",
+      "audit (senior|manager)",
+      "tax (manager|analyst|accountant|director|associate|specialist|senior)"
+     ]
+    },
+    "fpa": {
+     "label": "FP&A and strategic finance",
+     "include": [
+      "fp&a",
+      "financial (planning|analyst|analysis)",
+      "strategic finance",
+      "finance (analyst|business partner|manager|lead)",
+      "corporate finance",
+      "investor relations"
+     ]
+    },
+    "finance_ops": {
+     "label": "Finance ops, billing and procurement",
+     "include": [
+      "finance (operations|ops|systems|associate|specialist)",
+      "billing (specialist|analyst|operations|manager|associate)",
+      "collections (specialist|analyst|manager)",
+      "^procurement|procurement (manager|lead|specialist|analyst)",
+      "purchasing",
+      "treasury",
+      "deal desk analyst",
+      "order management",
+      "revenue operations analyst, finance"
+     ]
+    },
+    "finance_leadership": {
+     "label": "Finance leaders and generalists",
+     "include": [
+      "\\bcfo\\b",
+      "chief financial",
+      "(director|head|vp|vice president),? (of )?(finance|accounting)",
+      "^finance\\b"
+     ]
+    }
+   },
+   "exclude": [
+    "\\b(software|backend|frontend|full[- ]?stack|platform|data) engineer",
+    "financial (services|crime)",
+    "\\b(fintech|finserv)\\b"
+   ]
+  },
+  "operations": {
+   "label": "Operations",
+   "segments": {
+    "bizops": {
+     "label": "Business operations and strategy",
+     "include": [
+      "business operations",
+      "\\bbiz ?ops\\b",
+      "strategy (and|&) operations",
+      "\\bs&o\\b",
+      "strategy (manager|lead|associate|analyst)",
+      "corporate (strategy|development)",
+      "chief of staff"
+     ]
+    },
+    "program_ops": {
+     "label": "Program and project operations",
+     "include": [
+      "operations (program|project) manager",
+      "program operations",
+      "customer operations",
+      "support operations",
+      "trust (and|&) safety operations",
+      "operations analyst",
+      "operations associate",
+      "operations specialist"
+     ]
+    },
+    "supply_chain": {
+     "label": "Supply chain, logistics and vendor management",
+     "include": [
+      "supply chain",
+      "logistics",
+      "fulfillment",
+      "vendor (manager|management)",
+      "sourcing (manager|lead|specialist)",
+      "inventory",
+      "manufacturing",
+      "warehouse"
+     ]
+    },
+    "workplace_admin": {
+     "label": "Workplace, office and executive support",
+     "include": [
+      "workplace",
+      "office (manager|coordinator|operations)",
+      "facilities",
+      "executive (assistant|business partner)",
+      "\\bea\\b",
+      "administrative"
+     ]
+    },
+    "ops_leadership": {
+     "label": "Operations managers and leaders",
+     "include": [
+      "\\bcoo\\b",
+      "chief operating",
+      "(director|head|vp|vice president),? (of )?operations",
+      "operations (manager|lead|director)",
+      "\\boperations\\b",
+      "\\bops\\b"
+     ]
+    }
+   },
+   "exclude": [
+    "\\b(software|backend|frontend|full[- ]?stack|platform|data|security) engineer",
+    "\\b(it|security|marketing|sales|revenue|gtm|people|hr|finance|accounting|product|dev|ml|data)( |-)?ops\\b",
+    "\\b(it|security|marketing|sales|revenue|people|hr|finance|accounting|product|data|ml|cloud|network) operations\\b"
+   ]
+  },
+  "legal": {
+   "label": "Legal",
+   "segments": {
+    "legal": {
+     "label": "Legal, contracts and legal ops",
+     "include": [
+      "counsel",
+      "attorney",
+      "lawyer",
+      "paralegal",
+      "\\blegal\\b",
+      "contracts? (manager|specialist|administrator|lead)",
+      "\\bclo\\b|chief legal"
+     ]
+    }
+   },
+   "exclude": []
+  },
+  "other": {
+   "label": "Other roles",
+   "segments": {
+    "other_roles": {
+     "label": "Other roles",
+     "include": [
+      "."
+     ]
+    }
+   },
+   "exclude": []
+  }
+ },
+ "levels": {
+  "exec": "\\b(vp|vice president|chief|cro|cto|cpo|cmo|cio|ciso|svp|evp)\\b",
+  "director": "\\b(director|head of)\\b",
+  "staff": "\\b(staff|principal|distinguished|architect|group product manager)\\b",
+  "manager": "\\b(manager|team lead|leader)\\b",
+  "senior": "\\b(senior|sr\\.?|iii|iv|lead)\\b|\\b(enterprise|strategic|majors|large enterprise)\\b.*\\baccount (executive|manager)|\\baccount executive\\b.*\\b(enterprise|strategic|majors)\\b",
+  "entry": "\\b(junior|jr\\.?|associate|entry[- ]level|new grad|graduate|intern|apprentice)\\b|\\b(sdr|bdr|adr|mdr)\\b|development rep|\\b(engineer|manager|analyst) i\\b"
+ },
+ "ic_manager_titles": "\\b(product|account|program|project|partner(ships)?|community|brand|events?|content|marketing|success|territory|channel|solutions|compliance|security|operations|generation|gen|implementation|onboarding|lifecycle|growth|enablement|renewals?|expansion|social media|seo) manager\\b",
+ "level_order": [
+  "entry",
+  "mid",
+  "senior",
+  "staff",
+  "manager",
+  "director",
+  "exec"
+ ],
+ "locations": {
+  "Remote": [],
+  "San Francisco": [
+   "san francisco",
+   "sf bay",
+   "bay area",
+   "silicon valley",
+   "re:\\bsf\\b",
+   "palo alto",
+   "mountain view",
+   "oakland",
+   "menlo park",
+   "redwood city",
+   "san mateo",
+   "south san francisco",
+   "san jose",
+   "santa clara",
+   "sunnyvale",
+   "cupertino",
+   "fremont",
+   "berkeley",
+   "emeryville",
+   "foster city",
+   "burlingame",
+   "san bruno",
+   "milpitas",
+   "campbell",
+   "los gatos",
+   "los altos",
+   "walnut creek",
+   "pleasanton",
+   "livermore",
+   "hayward",
+   "san carlos",
+   "belmont",
+   "brisbane",
+   "daly city",
+   "millbrae",
+   "san leandro",
+   "alameda",
+   "richmond",
+   "san rafael",
+   "novato",
+   "santa cruz"
+  ],
+  "New York": [
+   "new york",
+   "nyc",
+   "re:\\bny\\b",
+   "brooklyn",
+   "manhattan",
+   "queens",
+   "bronx",
+   "staten island",
+   "long island",
+   "buffalo",
+   "rochester",
+   "albany",
+   "syracuse",
+   "ithaca",
+   "white plains",
+   "yonkers",
+   "re:, ny($|[,;)]| \\d{5})"
+  ],
+  "Los Angeles": [
+   "los angeles",
+   "santa monica",
+   "culver city",
+   "el segundo",
+   "playa vista",
+   "venice",
+   "pasadena",
+   "burbank",
+   "west hollywood",
+   "marina del rey",
+   "long beach",
+   "glendale",
+   "torrance",
+   "hawthorne",
+   "inglewood",
+   "beverly hills",
+   "century city",
+   "manhattan beach",
+   "calabasas",
+   "thousand oaks",
+   "sherman oaks",
+   "studio city",
+   "woodland hills",
+   "carson"
+  ],
+  "San Diego": [
+   "san diego",
+   "la jolla",
+   "carlsbad",
+   "del mar",
+   "sorrento valley",
+   "chula vista",
+   "oceanside",
+   "escondido",
+   "encinitas"
+  ],
+  "California": [
+   "california",
+   "orange county",
+   "irvine",
+   "sacramento",
+   "santa barbara",
+   "fresno",
+   "riverside",
+   "costa mesa",
+   "newport beach",
+   "re:(?<!, on)(?<!, qc)(?<!, bc)(?<!, ab), ca($|[,;)]| \\d{5})",
+   "re:\\bus ?- ?ca\\b"
+  ]
+ },
+ "weights": {
+  "location": {
+   "Remote": 30,
+   "San Francisco": 20,
+   "New York": 20,
+   "Los Angeles": 20,
+   "San Diego": 20,
+   "California": 20
+  },
+  "function_match": 30,
+  "adjacent_function": 10,
+  "level_exact": 20,
+  "level_near": 10,
+  "pay_meets_floor": 10,
+  "pay_unknown": 3,
+  "fresh_days": 14,
+  "fresh": 10
+ },
+ "company_stages": [
+  "pre-seed",
+  "seed",
+  "series a",
+  "series b",
+  "series c",
+  "series d",
+  "growth"
+ ],
+ "skip_companies": [],
+ "exclude_titles": "\\b(instructor|contractor)\\b",
+ "non_us_markers": "\\b(colombia|turkey|europe|emea|meta|apac|apj|anz|latam|uk|ireland|canada|singapore|india|japan|germany|france|brazil|mexico|australia|israel|korea|spain|italy|netherlands|poland|sweden|switzerland|dach|nordics|benelux|uae|dubai|saudi|south africa|argentina|chile|portugal|china|hong kong|taiwan|vietnam|indonesia|philippines|new zealand|london|paris|berlin|toronto|vancouver|sydney|tokyo|bangalore|dublin|amsterdam|madrid|munich)\\b|[\u00a3\u20ac\u20b9]|\\b(czk|eur|gbp|cad|inr)\\b",
+ "display_order": [
+  "engineering",
+  "product",
+  "design",
+  "sales",
+  "sales_management",
+  "customer_success",
+  "marketing",
+  "it",
+  "people",
+  "finance",
+  "operations",
+  "legal",
+  "other"
+ ]
+}

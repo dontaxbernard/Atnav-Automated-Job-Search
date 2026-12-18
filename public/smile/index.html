@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wear a smile: Atnav</title>
+<meta name="description" content="A free LinkedIn banner, a smiley profile picture and a ring for your own photo, from Atnav.">
+<meta property="og:title" content="Wear a smile">
+<meta property="og:description" content="A free LinkedIn banner and photo ring from Atnav. Good people. Good roles. Pass it on.">
+<meta property="og:image" content="https://atnav.org/brand/share-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#007f55">
+<link rel="icon" href="/brand/smile-profile-picture.png">
+<style>
+@font-face{font-family:"Overpass";font-weight:400;font-display:swap;src:url(/fonts/overpass-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-weight:700;font-display:swap;src:url(/fonts/overpass-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-weight:800;font-display:swap;src:url(/fonts/overpass-latin-800-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#052e1f,#eef7f2);--soft:light-dark(#4b4b4b,#a9c4b6);--line:light-dark(#e4e4e4,#1d3a2c);--green:#007f55}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,Arial,sans-serif}
+.wrap{max-width:880px;margin:auto;padding:0 20px}
+header{background:var(--green);color:#fff}
+header .wrap{padding-block:28px 40px}
+header a{color:#fff;font-weight:700;font-size:15px}
+h1{font-weight:800;font-size:clamp(40px,8vw,64px);line-height:1;margin:22px 0 10px;letter-spacing:-.01em}
+header p{margin:0;max-width:52ch;font-size:18px}
+section{padding-block:36px;border-bottom:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 4px}
+section>p{margin:0 0 16px;color:var(--soft);max-width:60ch}
+.art{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+@media(max-width:640px){.pair{grid-template-columns:1fr}}
+.round{width:min(260px,70vw);height:auto;aspect-ratio:1;border-radius:50%;display:block}
+.btn{display:inline-flex;align-items:center;font:inherit;font-weight:700;border:0;border-radius:999px;background:var(--green);color:#fff;padding:10px 20px;min-height:46px;margin-top:14px;text-decoration:none;cursor:pointer}
+.file{display:inline-flex;align-items:center;font-weight:700;border:2px solid var(--ink);border-radius:999px;padding:9px 20px;min-height:46px;cursor:pointer}
+.file:focus-within{outline:3px solid var(--green);outline-offset:2px}
+.file input{position:absolute;width:1px;height:1px;opacity:0}
+#smileMsg{min-height:1.5em;color:var(--soft);font-size:15px;margin:10px 0 0}
+ol{margin:8px 0 0;padding-left:20px;color:var(--soft);font-size:15px}
+footer{padding-block:28px;font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a href="/">Back to Atnav</a>
+  <h1>Wear a smile</h1>
+  <p>A quiet way to say we're in this together. Use any of these on your profile, or none. They're free, and nothing is posted for you.</p>
+</div></header>
+
+<main class="wrap">
+  <section aria-labelledby="bannerTitle">
+    <h2 id="bannerTitle">LinkedIn banner</h2>
+    <p>The left side is left empty, so your profile photo doesn't cover anything.</p>
+    <img class="art" src="/brand/linkedin-banner.png" alt="A green banner with a yellow smiley and atnav.org on the right" width="1584" height="396">
+    <a class="btn" href="/brand/linkedin-banner.png" download="atnav-linkedin-banner.png">Download the banner</a>
+    <ol><li>On LinkedIn, open your profile and tap the pencil on your banner.</li><li>Upload this picture and save.</li></ol>
+  </section>
+
+  <section aria-labelledby="ringTitle">
+    <h2 id="ringTitle">Your photo with the smile</h2>
+    <p>Pick your photo and we'll add the green ring and the smiley. Your photo stays on your device. We never see it.</p>
+    <div class="pair">
+      <div>
+        <label class="file">Choose your photo<input type="file" id="smilePhoto" accept="image/*"></label>
+        <p id="smileMsg" role="status"></p>
+        <a class="btn" id="smileSave" download="atnav-profile-photo.png" hidden>Save your photo</a>
+      </div>
+      <canvas id="smileOut" class="round" width="800" height="800" role="img" aria-label="Your photo with the Atnav ring" hidden></canvas>
+    </div>
+  </section>
+
+  <section aria-labelledby="picTitle">
+    <h2 id="picTitle">Or just the smile</h2>
+    <p>A plain smiley to use as your profile picture.</p>
+    <img class="round" src="/brand/smile-profile-picture.png" alt="A yellow smiley on green" width="800" height="800">
+    <a class="btn" href="/brand/smile-profile-picture.png" download="atnav-smile.png">Download the smile</a>
+  </section>
+</main>
+<footer><div class="wrap">Atnav is an independent community project. We look out for each other and help each other find what's next.</div></footer>
+
+<script>
+// The photo never leaves the browser: it is drawn on a canvas here and saved from there.
+document.getElementById("smilePhoto").addEventListener("change", async (e) => {
+  const file = e.target.files && e.target.files[0];
+  const msg = document.getElementById("smileMsg"), out = document.getElementById("smileOut"), save = document.getElementById("smileSave");
+  if (!file) return;
+  const url = URL.createObjectURL(file);
+  const load = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
+  try {
+    msg.textContent = "Adding the smile…";
+    const [photo, ring] = await Promise.all([load(url), load("/brand/photo-frame.png")]);
+    const side = Math.min(photo.naturalWidth, photo.naturalHeight);
+    const g = out.getContext("2d");
+    g.fillStyle = "#007f55";
+    g.fillRect(0, 0, 800, 800);
+    g.drawImage(photo, (photo.naturalWidth - side) / 2, (photo.naturalHeight - side) / 2, side, side, 0, 0, 800, 800);
+    g.drawImage(ring, 0, 0, 800, 800);
+    save.href = out.toDataURL("image/png");
+    out.hidden = false;
+    save.hidden = false;
+    msg.textContent = "Here it is. Save it, then upload it as your profile photo.";
+  } catch {
+    msg.textContent = "We couldn't open that photo. Try a JPG or PNG.";
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+});
+</script>
+</body>
+</html>

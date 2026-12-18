@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alumni job board (admin)</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="A job board of open roles at B2B SaaS startups for people looking for their next role. Visitors filter roles by function, specialty, level, location and pay, and sign up with their name and email to get new matching roles by email each morning. Green and pink blocks with bold grotesque type, like a medicine box label.">
+<style>
+/* Overpass (github.com/RedHatOfficial/Overpass, SIL OFL 1.1, see /fonts/OFL.txt): after the US highway-sign lettering. */
+@font-face{font-family:"Overpass";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/overpass-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/overpass-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/overpass-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/overpass-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/overpass-latin-800-normal.woff2) format("woff2")}
+
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#eef7f2);--soft:light-dark(#4b4b4b,#a9c4b6);--line:light-dark(#e4e4e4,#1d3a2c);--green:#007f55;--gink:#fff;--pink:light-dark(#ffd6e0,#3a1f27);--pinkink:light-dark(#0b0b0b,#ffe3ea);--card:light-dark(#fff,#0a2418)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+header{background:var(--green);color:var(--gink)}
+.wrap{max-width:1240px;margin:auto;padding:0 20px}
+header .wrap{padding-block:28px 24px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between}
+h1{font-weight:800;font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0;letter-spacing:-.01em}
+header p{margin:8px 0 0;max-width:60ch}
+.stats{display:flex;gap:24px}
+.stats b{display:block;font-size:34px;font-weight:800;line-height:1}
+.stats span{font-size:14px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:0;border-bottom:2px solid var(--ink)}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+.board{padding:20px;border-right:2px solid var(--ink)}
+@media(max-width:900px){.board{border-right:0}}
+.signup{background:var(--pink);color:var(--pinkink);padding:24px 20px}
+@media(min-width:901px){.signup>div{position:sticky;top:16px}}
+h2{font-size:24px;font-weight:800;margin:0 0 8px;line-height:1.1}
+.group{margin-bottom:14px}
+.group>label,.lbl{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip small{opacity:.7}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.row>*{flex:1 1 180px}
+select,input{font:inherit;font-size:16px;width:100%;min-height:44px;padding:8px 10px;border:2px solid var(--ink);border-radius:6px;background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.count{font-weight:600;margin:14px 0 6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.count button{font:inherit;font-size:14px;background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer;min-height:44px}
+ul.roles{list-style:none;margin:0;padding:0}
+.roles li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.roles a.t{font-weight:600;text-decoration:none}
+.roles a.t:hover{text-decoration:underline}
+.meta{font-size:14px;color:var(--soft)}
+.tag{font-size:13px;align-self:start;white-space:nowrap;padding:2px 8px;border-radius:4px;background:var(--green);color:var(--gink)}
+.tag.sf,.tag.ny{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.more{margin:16px 0;font:inherit;font-weight:600;min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:6px;cursor:pointer}
+.signup p{margin:0 0 12px}
+.signup input{background:#fff;color:#0b0b0b;border-color:#0b0b0b;margin-bottom:10px}
+.prefs{font-size:14px;background:rgba(255,255,255,.55);border-radius:6px;padding:10px;margin-bottom:12px}
+:root[data-theme=dark] .prefs{background:rgba(0,0,0,.25)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .prefs{background:rgba(0,0,0,.25)}}
+.go{font:inherit;font-weight:800;font-size:17px;width:100%;min-height:48px;border:0;border-radius:6px;background:#0b0b0b;color:#fff;cursor:pointer}
+.msg{font-weight:600;margin-top:10px;min-height:1.5em}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+footer .wrap{padding-block:20px;font-size:14px;color:var(--soft)}
+.empty{padding:24px 0;color:var(--soft)}
+@media(prefers-reduced-motion:no-preference){.chip,.go{transition:background .15s,color .15s}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div>
+    <h1>Alumni job board</h1>
+    <p>Open roles at B2B SaaS startups for people looking for their next role, in every function. Remote first, then San Francisco and New York. Pick what you do, then sign up to get new matches by email every morning.</p>
+  </div>
+  <div class="stats" aria-live="polite"><div><b id="nTotal">–</b><span>open roles</span></div><div><b id="nRemote">–</b><span>remote</span></div><div><b id="nCos">–</b><span>startups</span></div><div><b id="nVisit">–</b><span id="nVisitLabel">new visitors today</span></div></div>
+</div></header>
+
+<main class="wrap" style="padding:0">
+  <section class="board" aria-label="Open roles">
+    <div class="group"><span class="lbl">What do you do?</span><div class="chips" id="fns"></div></div>
+    <div class="row">
+      <div class="group"><label for="seg">Specialty</label><select id="seg"><option value="">Any specialty</option></select></div>
+      <div class="group"><label for="q">Search titles or companies</label><input id="q" type="search" placeholder="e.g. enterprise, security, Ramp"></div>
+    </div>
+    <div class="group"><span class="lbl">Level</span><div class="chips" id="lvls"></div></div>
+    <div class="row">
+      <div class="group"><span class="lbl">Where</span><div class="chips" id="locs"></div></div>
+      <div class="group"><label for="pay">Lowest pay you'd take (USD, top of range)</label><input id="pay" type="number" min="0" step="5000" inputmode="numeric" placeholder="Any"></div>
+    </div>
+    <div class="count"><span id="count">Loading roles…</span><button id="reset" type="button">Clear filters</button></div>
+    <ul class="roles" id="list"></ul>
+    <button class="more" id="more" type="button" hidden>Show more</button>
+  </section>
+
+  <aside class="signup" aria-label="Daily email sign-up"><div>
+    <h2>Get new roles every morning</h2>
+    <p>We check every board before 6 AM Pacific and email you only the new roles that match your filters.</p>
+    <form id="form" novalidate>
+      <label class="lbl" for="name">Name</label><input id="name" name="name" autocomplete="name" required maxlength="80">
+      <label class="lbl" for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="200">
+      <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+      <div class="prefs" id="prefs"></div>
+      <button class="go" type="submit">Email me these roles</button>
+      <div class="msg" id="msg" role="status"></div>
+    </form>
+    <p style="font-size:13px;margin-top:12px">We send a confirmation email first. Every email has a one-tap unsubscribe that deletes your details. We never apply or share your details with anyone.</p>
+  </div></aside>
+</main>
+
+<section class="wrap" id="landers" aria-labelledby="landersTitle" hidden style="padding-block:24px">
+  <h2 id="landersTitle" style="margin:0 0 4px">Names for the "landed" count</h2>
+  <p style="margin:0 0 10px;font-size:14px">People who landed and asked to show their first name. Nothing shows on the page until you approve it.</p>
+  <ul id="landersList" style="list-style:none;padding:0;margin:0"></ul>
+</section>
+
+<footer><div class="wrap">An independent community board. Every role links to the company's own job posting; apply there.</div></footer>
+
+<script type="module" src="board.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
